@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Open Instagram</title>
+  <script>
+    function openApp() {
+      // Try Instagram app
+      window.location = "instagram://user?username=cafe702.vasai";
+
+      // Fallback after 800ms
+      setTimeout(function() {
+        window.location = "https://instagram.com/cafe702.vasai";
+      }, 800);
+    }
+  </script>
+</head>
+<body onload="openApp()">
+  <p>Redirecting to Instagram...</p>
+</body>
+</html>
